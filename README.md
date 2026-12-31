@@ -2,6 +2,8 @@
 
 The NHL standings re-scored so that a regulation win is worth three points, updated every night.
 
+**Live site: https://hockey-standings.vercel.app**
+
 ## The question
 
 > At mid-season, does 3-2-1-0 points percentage predict the rest of a team's season better than the NHL's official points percentage?
