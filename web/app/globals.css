@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* Colours taken from a rink: ice, blue lines, goal red, the yellow kickplate. */
+@theme {
+  --color-ice: #f1f6f9;
+  --color-ink: #14222e;
+  --color-muted: #52646f;
+  --color-line: #d5e0e7;
+  --color-blue: #1c4c9c;
+  --color-fall: #bb1f2a;
+  --color-rise: #18703f;
+  --color-kick: #f7ce46;
+  --color-kick-soft: #fdf3cf;
+}
+
+@theme inline {
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-ice);
+  color: var(--color-ink);
+  color-scheme: light;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-blue);
+  outline-offset: -3px;
+}
+
+h1,
+h2 {
+  text-wrap: balance;
+}
+
+/* Scoreboard lettering: the narrow width of the same typeface. */
+@utility condensed {
+  font-stretch: 72%;
+}
+
+@utility section-title {
+  font-size: 1.875rem;
+  line-height: 1.1;
+  font-weight: 800;
+  font-stretch: 72%;
+}

@@ -1,0 +1,37 @@
+name: Nightly standings
+
+on:
+  schedule:
+    - cron: "17 10 * * *" # 4:17 a.m. in Regina, after the West Coast games
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nightly-standings
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: analysis/requirements.txt
+      - run: pip install -r analysis/requirements.txt
+      - run: pytest
+      - run: python analysis/nightly.py
+      - name: Commit the standings if they changed
+        run: |
+          if git diff --quiet -- web/data/standings.json; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "Noah Stewart"
+          git config user.email "119093372+noahstew@users.noreply.github.com"
+          git add web/data/standings.json
+          git commit -m "Update standings"
+          git push
