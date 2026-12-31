@@ -8,7 +8,7 @@ function MoverList({ teams, direction }: { teams: Team[]; direction: 1 | -1 }) {
   const color = rising ? "text-rise" : "text-fall";
 
   if (movers.length === 0) {
-    return <p className="text-muted">No team {rising ? "moves up" : "drops"} tonight.</p>;
+    return <p className="text-muted">No team {rising ? "moves up" : "drops"}.</p>;
   }
 
   return (
@@ -42,7 +42,7 @@ export default function Movers({ teams }: { teams: Team[] }) {
   return (
     <section aria-labelledby="movers">
       <h2 id="movers" className="section-title">
-        Tonight&rsquo;s biggest movers
+        Biggest movers
       </h2>
       <p className="mt-1 max-w-prose text-muted">
         League rank under the NHL&rsquo;s points percentage, then under 3-2-1-0.
