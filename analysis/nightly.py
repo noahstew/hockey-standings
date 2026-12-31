@@ -27,6 +27,8 @@ OUTPUT_FIELDS = [
     "regulationWins",
     "otLosses",
     "losses",
+    "goalFor",
+    "goalAgainst",
     "goalDifferential",
     "points",
     "points_3210",
@@ -38,6 +40,10 @@ OUTPUT_FIELDS = [
     "division_official_rank",
     "division_rank_3210",
     "division_rank_change",
+    "playoff_seed_official",
+    "playoff_seed_3210",
+    "in_playoffs_official",
+    "in_playoffs_3210",
 ]
 
 

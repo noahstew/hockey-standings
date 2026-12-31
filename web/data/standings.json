@@ -12,6 +12,8 @@
       "regulationWins": 26,
       "otLosses": 3,
       "losses": 6,
+      "goalFor": 164,
+      "goalAgainst": 85,
       "goalDifferential": 79,
       "points": 63,
       "points_3210": 89,
@@ -22,7 +24,11 @@
       "rank_change": 0,
       "division_official_rank": 1,
       "division_rank_3210": 1,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "D1",
+      "playoff_seed_3210": "D1",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "EDM",
@@ -34,6 +40,8 @@
       "regulationWins": 21,
       "otLosses": 4,
       "losses": 9,
+      "goalFor": 151,
+      "goalAgainst": 113,
       "goalDifferential": 38,
       "points": 62,
       "points_3210": 83,
@@ -44,7 +52,11 @@
       "rank_change": 0,
       "division_official_rank": 1,
       "division_rank_3210": 1,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "D1",
+      "playoff_seed_3210": "D1",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "MIN",
@@ -56,6 +68,8 @@
       "regulationWins": 21,
       "otLosses": 7,
       "losses": 9,
+      "goalFor": 141,
+      "goalAgainst": 113,
       "goalDifferential": 28,
       "points": 57,
       "points_3210": 78,
@@ -66,7 +80,11 @@
       "rank_change": 0,
       "division_official_rank": 1,
       "division_rank_3210": 1,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "D1",
+      "playoff_seed_3210": "D1",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "OTT",
@@ -78,6 +96,8 @@
       "regulationWins": 21,
       "otLosses": 5,
       "losses": 11,
+      "goalFor": 128,
+      "goalAgainst": 108,
       "goalDifferential": 20,
       "points": 53,
       "points_3210": 74,
@@ -88,7 +108,11 @@
       "rank_change": 1,
       "division_official_rank": 1,
       "division_rank_3210": 1,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "D1",
+      "playoff_seed_3210": "D1",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "COL",
@@ -100,6 +124,8 @@
       "regulationWins": 19,
       "otLosses": 5,
       "losses": 10,
+      "goalFor": 147,
+      "goalAgainst": 109,
       "goalDifferential": 38,
       "points": 51,
       "points_3210": 70,
@@ -110,7 +136,11 @@
       "rank_change": -1,
       "division_official_rank": 2,
       "division_rank_3210": 2,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "D2",
+      "playoff_seed_3210": "D2",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "NJD",
@@ -122,6 +152,8 @@
       "regulationWins": 21,
       "otLosses": 0,
       "losses": 14,
+      "goalFor": 156,
+      "goalAgainst": 120,
       "goalDifferential": 36,
       "points": 54,
       "points_3210": 75,
@@ -132,7 +164,11 @@
       "rank_change": 1,
       "division_official_rank": 2,
       "division_rank_3210": 2,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "D2",
+      "playoff_seed_3210": "D2",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "FLA",
@@ -144,6 +180,8 @@
       "regulationWins": 19,
       "otLosses": 5,
       "losses": 11,
+      "goalFor": 135,
+      "goalAgainst": 115,
       "goalDifferential": 20,
       "points": 53,
       "points_3210": 72,
@@ -154,7 +192,11 @@
       "rank_change": -1,
       "division_official_rank": 2,
       "division_rank_3210": 2,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "D2",
+      "playoff_seed_3210": "D2",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "VGK",
@@ -166,6 +208,8 @@
       "regulationWins": 18,
       "otLosses": 11,
       "losses": 9,
+      "goalFor": 140,
+      "goalAgainst": 124,
       "goalDifferential": 16,
       "points": 53,
       "points_3210": 71,
@@ -176,7 +220,11 @@
       "rank_change": 0,
       "division_official_rank": 2,
       "division_rank_3210": 2,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "D2",
+      "playoff_seed_3210": "D2",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "WSH",
@@ -188,6 +236,8 @@
       "regulationWins": 20,
       "otLosses": 0,
       "losses": 15,
+      "goalFor": 135,
+      "goalAgainst": 120,
       "goalDifferential": 15,
       "points": 44,
       "points_3210": 64,
@@ -198,7 +248,11 @@
       "rank_change": 2,
       "division_official_rank": 3,
       "division_rank_3210": 3,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "D3",
+      "playoff_seed_3210": "D3",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "NSH",
@@ -210,6 +264,8 @@
       "regulationWins": 16,
       "otLosses": 9,
       "losses": 10,
+      "goalFor": 130,
+      "goalAgainst": 119,
       "goalDifferential": 11,
       "points": 51,
       "points_3210": 67,
@@ -220,7 +276,11 @@
       "rank_change": -1,
       "division_official_rank": 3,
       "division_rank_3210": 3,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "D3",
+      "playoff_seed_3210": "D3",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "DAL",
@@ -232,6 +292,8 @@
       "regulationWins": 16,
       "otLosses": 3,
       "losses": 13,
+      "goalFor": 117,
+      "goalAgainst": 105,
       "goalDifferential": 12,
       "points": 47,
       "points_3210": 63,
@@ -242,7 +304,11 @@
       "rank_change": -1,
       "division_official_rank": 4,
       "division_rank_3210": 4,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "WC1",
+      "playoff_seed_3210": "WC1",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "NYR",
@@ -254,6 +320,8 @@
       "regulationWins": 20,
       "otLosses": 3,
       "losses": 16,
+      "goalFor": 115,
+      "goalAgainst": 125,
       "goalDifferential": -10,
       "points": 45,
       "points_3210": 65,
@@ -264,7 +332,11 @@
       "rank_change": 4,
       "division_official_rank": 4,
       "division_rank_3210": 4,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "WC3",
+      "playoff_seed_3210": "WC1",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "TBL",
@@ -276,6 +348,8 @@
       "regulationWins": 17,
       "otLosses": 6,
       "losses": 14,
+      "goalFor": 122,
+      "goalAgainst": 126,
       "goalDifferential": -4,
       "points": 46,
       "points_3210": 63,
@@ -286,7 +360,11 @@
       "rank_change": 0,
       "division_official_rank": 4,
       "division_rank_3210": 3,
-      "division_rank_change": 1
+      "division_rank_change": 1,
+      "playoff_seed_official": "WC1",
+      "playoff_seed_3210": "D3",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "STL",
@@ -298,6 +376,8 @@
       "regulationWins": 17,
       "otLosses": 4,
       "losses": 16,
+      "goalFor": 137,
+      "goalAgainst": 136,
       "goalDifferential": 1,
       "points": 46,
       "points_3210": 63,
@@ -308,7 +388,11 @@
       "rank_change": 4,
       "division_official_rank": 6,
       "division_rank_3210": 5,
-      "division_rank_change": 1
+      "division_rank_change": 1,
+      "playoff_seed_official": "WC3",
+      "playoff_seed_3210": "WC2",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "UTA",
@@ -320,6 +404,8 @@
       "regulationWins": 15,
       "otLosses": 5,
       "losses": 15,
+      "goalFor": 129,
+      "goalAgainst": 136,
       "goalDifferential": -7,
       "points": 47,
       "points_3210": 62,
@@ -330,7 +416,11 @@
       "rank_change": 0,
       "division_official_rank": 5,
       "division_rank_3210": 6,
-      "division_rank_change": -1
+      "division_rank_change": -1,
+      "playoff_seed_official": "WC2",
+      "playoff_seed_3210": "WC3",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": false
     },
     {
       "teamAbbrev": "BUF",
@@ -342,6 +432,8 @@
       "regulationWins": 14,
       "otLosses": 6,
       "losses": 14,
+      "goalFor": 131,
+      "goalAgainst": 132,
       "goalDifferential": -1,
       "points": 46,
       "points_3210": 60,
@@ -352,7 +444,11 @@
       "rank_change": -2,
       "division_official_rank": 5,
       "division_rank_3210": 4,
-      "division_rank_change": 1
+      "division_rank_change": 1,
+      "playoff_seed_official": "WC2",
+      "playoff_seed_3210": "WC2",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "BOS",
@@ -364,6 +460,8 @@
       "regulationWins": 16,
       "otLosses": 1,
       "losses": 18,
+      "goalFor": 133,
+      "goalAgainst": 126,
       "goalDifferential": 7,
       "points": 43,
       "points_3210": 59,
@@ -374,7 +472,11 @@
       "rank_change": 3,
       "division_official_rank": 6,
       "division_rank_3210": 5,
-      "division_rank_change": 1
+      "division_rank_change": 1,
+      "playoff_seed_official": "WC5",
+      "playoff_seed_3210": "WC3",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": false
     },
     {
       "teamAbbrev": "WPG",
@@ -386,6 +488,8 @@
       "regulationWins": 15,
       "otLosses": 5,
       "losses": 16,
+      "goalFor": 124,
+      "goalAgainst": 130,
       "goalDifferential": -6,
       "points": 45,
       "points_3210": 60,
@@ -396,7 +500,11 @@
       "rank_change": 1,
       "division_official_rank": 7,
       "division_rank_3210": 7,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "WC4",
+      "playoff_seed_3210": "WC4",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": false
     },
     {
       "teamAbbrev": "MTL",
@@ -408,6 +516,8 @@
       "regulationWins": 12,
       "otLosses": 8,
       "losses": 13,
+      "goalFor": 120,
+      "goalAgainst": 123,
       "goalDifferential": -3,
       "points": 48,
       "points_3210": 60,
@@ -418,7 +528,11 @@
       "rank_change": -7,
       "division_official_rank": 3,
       "division_rank_3210": 6,
-      "division_rank_change": -3
+      "division_rank_change": -3,
+      "playoff_seed_official": "D3",
+      "playoff_seed_3210": "WC4",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": false
     },
     {
       "teamAbbrev": "NYI",
@@ -430,6 +544,8 @@
       "regulationWins": 13,
       "otLosses": 7,
       "losses": 14,
+      "goalFor": 116,
+      "goalAgainst": 116,
       "goalDifferential": 0,
       "points": 45,
       "points_3210": 58,
@@ -440,7 +556,11 @@
       "rank_change": -3,
       "division_official_rank": 5,
       "division_rank_3210": 5,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "WC4",
+      "playoff_seed_3210": "WC5",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": false
     },
     {
       "teamAbbrev": "ANA",
@@ -452,6 +572,8 @@
       "regulationWins": 17,
       "otLosses": 3,
       "losses": 19,
+      "goalFor": 146,
+      "goalAgainst": 149,
       "goalDifferential": -3,
       "points": 41,
       "points_3210": 58,
@@ -462,7 +584,11 @@
       "rank_change": 4,
       "division_official_rank": 6,
       "division_rank_3210": 3,
-      "division_rank_change": 3
+      "division_rank_change": 3,
+      "playoff_seed_official": "WC7",
+      "playoff_seed_3210": "D3",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": true
     },
     {
       "teamAbbrev": "LAK",
@@ -474,6 +600,8 @@
       "regulationWins": 13,
       "otLosses": 3,
       "losses": 17,
+      "goalFor": 120,
+      "goalAgainst": 121,
       "goalDifferential": -1,
       "points": 39,
       "points_3210": 52,
@@ -484,7 +612,11 @@
       "rank_change": 0,
       "division_official_rank": 4,
       "division_rank_3210": 4,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "WC5",
+      "playoff_seed_3210": "WC5",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": false
     },
     {
       "teamAbbrev": "SEA",
@@ -496,6 +628,8 @@
       "regulationWins": 13,
       "otLosses": 7,
       "losses": 15,
+      "goalFor": 126,
+      "goalAgainst": 137,
       "goalDifferential": -11,
       "points": 39,
       "points_3210": 52,
@@ -506,7 +640,11 @@
       "rank_change": 0,
       "division_official_rank": 5,
       "division_rank_3210": 5,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "WC6",
+      "playoff_seed_3210": "WC6",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": false
     },
     {
       "teamAbbrev": "SJS",
@@ -518,6 +656,8 @@
       "regulationWins": 11,
       "otLosses": 3,
       "losses": 19,
+      "goalFor": 127,
+      "goalAgainst": 156,
       "goalDifferential": -29,
       "points": 45,
       "points_3210": 56,
@@ -528,7 +668,11 @@
       "rank_change": -3,
       "division_official_rank": 3,
       "division_rank_3210": 6,
-      "division_rank_change": -3
+      "division_rank_change": -3,
+      "playoff_seed_official": "D3",
+      "playoff_seed_3210": "WC7",
+      "in_playoffs_official": true,
+      "in_playoffs_3210": false
     },
     {
       "teamAbbrev": "CGY",
@@ -540,6 +684,8 @@
       "regulationWins": 15,
       "otLosses": 4,
       "losses": 20,
+      "goalFor": 101,
+      "goalAgainst": 140,
       "goalDifferential": -39,
       "points": 36,
       "points_3210": 51,
@@ -550,7 +696,11 @@
       "rank_change": 2,
       "division_official_rank": 7,
       "division_rank_3210": 7,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "WC8",
+      "playoff_seed_3210": "WC8",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": false
     },
     {
       "teamAbbrev": "CBJ",
@@ -562,6 +712,8 @@
       "regulationWins": 9,
       "otLosses": 2,
       "losses": 18,
+      "goalFor": 112,
+      "goalAgainst": 130,
       "goalDifferential": -18,
       "points": 40,
       "points_3210": 49,
@@ -572,7 +724,11 @@
       "rank_change": -2,
       "division_official_rank": 6,
       "division_rank_3210": 6,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "WC6",
+      "playoff_seed_3210": "WC6",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": false
     },
     {
       "teamAbbrev": "PHI",
@@ -584,6 +740,8 @@
       "regulationWins": 13,
       "otLosses": 7,
       "losses": 19,
+      "goalFor": 110,
+      "goalAgainst": 129,
       "goalDifferential": -19,
       "points": 37,
       "points_3210": 50,
@@ -594,7 +752,11 @@
       "rank_change": -1,
       "division_official_rank": 7,
       "division_rank_3210": 7,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "WC7",
+      "playoff_seed_3210": "WC7",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": false
     },
     {
       "teamAbbrev": "DET",
@@ -606,6 +768,8 @@
       "regulationWins": 13,
       "otLosses": 5,
       "losses": 20,
+      "goalFor": 112,
+      "goalAgainst": 125,
       "goalDifferential": -13,
       "points": 35,
       "points_3210": 48,
@@ -616,7 +780,11 @@
       "rank_change": 0,
       "division_official_rank": 7,
       "division_rank_3210": 7,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "WC8",
+      "playoff_seed_3210": "WC8",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": false
     },
     {
       "teamAbbrev": "CHI",
@@ -628,6 +796,8 @@
       "regulationWins": 11,
       "otLosses": 2,
       "losses": 22,
+      "goalFor": 95,
+      "goalAgainst": 144,
       "goalDifferential": -49,
       "points": 30,
       "points_3210": 41,
@@ -638,7 +808,11 @@
       "rank_change": 1,
       "division_official_rank": 8,
       "division_rank_3210": 8,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "WC9",
+      "playoff_seed_3210": "WC9",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": false
     },
     {
       "teamAbbrev": "TOR",
@@ -650,6 +824,8 @@
       "regulationWins": 11,
       "otLosses": 7,
       "losses": 22,
+      "goalFor": 117,
+      "goalAgainst": 141,
       "goalDifferential": -24,
       "points": 33,
       "points_3210": 44,
@@ -660,7 +836,11 @@
       "rank_change": 1,
       "division_official_rank": 8,
       "division_rank_3210": 8,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "WC10",
+      "playoff_seed_3210": "WC9",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": false
     },
     {
       "teamAbbrev": "PIT",
@@ -672,6 +852,8 @@
       "regulationWins": 7,
       "otLosses": 3,
       "losses": 21,
+      "goalFor": 121,
+      "goalAgainst": 142,
       "goalDifferential": -21,
       "points": 33,
       "points_3210": 40,
@@ -682,7 +864,11 @@
       "rank_change": -2,
       "division_official_rank": 8,
       "division_rank_3210": 8,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "WC9",
+      "playoff_seed_3210": "WC10",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": false
     },
     {
       "teamAbbrev": "VAN",
@@ -694,6 +880,8 @@
       "regulationWins": 6,
       "otLosses": 2,
       "losses": 31,
+      "goalFor": 108,
+      "goalAgainst": 171,
       "goalDifferential": -63,
       "points": 20,
       "points_3210": 26,
@@ -704,7 +892,11 @@
       "rank_change": 0,
       "division_official_rank": 8,
       "division_rank_3210": 8,
-      "division_rank_change": 0
+      "division_rank_change": 0,
+      "playoff_seed_official": "WC10",
+      "playoff_seed_3210": "WC10",
+      "in_playoffs_official": false,
+      "in_playoffs_3210": false
     }
   ]
 }

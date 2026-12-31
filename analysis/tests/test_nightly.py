@@ -28,6 +28,8 @@ def api_row(number):
         "goalFor": 101,
         "goalAgainst": 140,
         "goalDifferential": -39,
+        "divisionSequence": number % 8 + 1,
+        "wildcardSequence": 0,
     }
 
 

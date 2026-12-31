@@ -21,6 +21,16 @@ export type Team = {
   division_official_rank: number;
   division_rank_3210: number;
   division_rank_change: number;
+  playoff_seed_official: string;
+  playoff_seed_3210: string;
+  in_playoffs_official: boolean;
+  in_playoffs_3210: boolean;
+};
+
+export type Season = {
+  season: string; // "2025-26"
+  standings_date: string;
+  teams: Team[];
 };
 
 /** 0.425 -> ".425", the way hockey writes percentages. */

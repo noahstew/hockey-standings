@@ -25,6 +25,8 @@ COUNT_FIELDS = [
     "points",
     "goalFor",
     "goalAgainst",
+    "divisionSequence",  # the NHL's own place within the division
+    "wildcardSequence",  # 0 for a division's top three
 ]
 OTHER_FIELDS = ["goalDifferential"]  # may be negative
 
@@ -78,11 +80,11 @@ def parse_standings(payload):
     return teams
 
 
-def validate(teams, date):
+def validate(teams, date, team_count=TEAM_COUNT):
     """Raise ValidationError, listing every problem, if the data is wrong."""
-    if len(teams) != TEAM_COUNT:
-        raise ValidationError(f"expected {TEAM_COUNT} teams, got {len(teams)}")
-    if len({team["teamAbbrev"] for team in teams}) != TEAM_COUNT:
+    if len(teams) != team_count:
+        raise ValidationError(f"expected {team_count} teams, got {len(teams)}")
+    if len({team["teamAbbrev"] for team in teams}) != team_count:
         raise ValidationError("team abbreviations are not unique")
 
     problems = []

@@ -1,11 +1,12 @@
 import pytest
 
-from scoring import points_3210, points_pct, rank, score_standings
+from scoring import playoff_seeds, points_3210, points_pct, rank, score_standings
 
 
 def make_team(abbrev, wins, regulation_wins, losses, ot_losses, goal_diff=0, division="Pacific"):
     return {
         "teamAbbrev": abbrev,
+        "conferenceName": "Western",
         "divisionName": division,
         "gamesPlayed": wins + losses + ot_losses,
         "wins": wins,
@@ -99,6 +100,24 @@ def test_division_ranks_only_compare_teams_in_the_same_division():
     assert scored["REG"]["division_rank_3210"] == 1
     assert scored["REG"]["division_rank_change"] == 1
     assert scored["BIG"]["division_rank_3210"] == 1
+
+
+def test_playoff_seeds_take_three_per_division_then_two_wild_cards():
+    # Central is much stronger than Pacific, so both wild cards come from it.
+    central = [
+        {"teamAbbrev": f"C{n}", "conferenceName": "Western", "divisionName": "Central",
+         "pct": 0.9 - n / 100, "regulationWins": 0, "goalDifferential": 0}
+        for n in range(1, 7)
+    ]
+    pacific = [
+        {**team, "teamAbbrev": f"P{n}", "divisionName": "Pacific", "pct": 0.5 - n / 100}
+        for n, team in enumerate(central, start=1)
+    ]
+
+    seeds = playoff_seeds(central + pacific, "pct")
+
+    assert [seeds[f"C{n}"] for n in range(1, 7)] == ["D1", "D2", "D3", "WC1", "WC2", "WC3"]
+    assert [seeds[f"P{n}"] for n in range(1, 5)] == ["D1", "D2", "D3", "WC4"]
 
 
 def test_input_is_not_modified():
