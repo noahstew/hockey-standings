@@ -6,12 +6,6 @@ The NHL standings re-scored so that a regulation win is worth three points, upda
 
 The site has two tabs: **Standings** (wild card, division and league views, for this season or a past one) and **How it works**.
 
-## The question
-
-> At mid-season, does 3-2-1-0 points percentage predict the rest of a team's season better than the NHL's official points percentage?
-
-**Result: not yet run.** The site publishes current and past standings re-scored; the prediction study is still to come.
-
 ## The two systems
 
 | Result                    | NHL | 3-2-1-0 |
@@ -38,18 +32,9 @@ The top three teams in each division get in, plus two wild cards in each confere
 
 `analysis/history.py` re-scores the final standings from 2016-17 to 2025-26 under both systems. It leaves out 2019-20 and 2020-21, when COVID changed the schedule and playoff format. It writes one row per team-season to `data/history.csv`, and the same seasons to `web/data/history.json` for the site's season picker. The NHL playoff field comes from the league's own ordering, so it uses each season's real tiebreakers; the 3-2-1-0 field uses points percentage, regulation wins, then goal differential.
 
-## Planned study method
-
-- **Seasons:** 2021-22 to 2025-26.
-- **Snapshot:** standings on January 15.
-- **Predictors:** NHL points percentage and 3-2-1-0 points percentage at the snapshot, each in its own simple linear regression.
-- **Target:** goal differential per game after the snapshot, which favours neither system.
-- **Test:** hold out one season at a time and compare mean absolute error with a baseline that always predicts the training average.
-
 ## Limits
 
-- Five seasons is only about 160 team-seasons.
-- Teams play to the current rules. Under 3-2-1-0 they might play differently late in tied games, so this re-scores history and does not simulate it.
+Teams play to the current rules. Under 3-2-1-0 they might play differently late in tied games, so this re-scores history and does not simulate it.
 
 ## How it works
 

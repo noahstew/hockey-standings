@@ -1,8 +1,6 @@
 # NHL 3-2-1-0 Standings
 
-Build a small public site that re-scores the NHL standings under a 3-2-1-0 points system, updates every night, and answers one question with data:
-
-> At mid-season, does 3-2-1-0 points percentage predict the rest of a team's season better than the NHL's official points percentage?
+Build a small public site that re-scores the NHL standings under a 3-2-1-0 points system, updates every night, and shows how the standings and playoff field would differ.
 
 Portfolio project for a hockey analytics job application. Keep it small, correct, and easy for me to explain in an interview. Readable code beats clever code.
 
@@ -26,7 +24,7 @@ Use `regulationWins`, not `regulationPlusOtWins`. `otLosses` already includes sh
 
 ## Stack
 
-- **Analysis:** Python, requests, pandas, NumPy, scikit-learn, Matplotlib, pytest
+- **Analysis:** Python, requests, pandas, pytest
 - **Site:** Next.js (App Router), TypeScript, Tailwind
 - **Nightly job:** GitHub Actions
 - **Hosting:** Vercel, connected to the GitHub repo
@@ -44,13 +42,13 @@ analysis/
   fetch.py        # API calls, retries, validation
   scoring.py      # pure functions, no network
   nightly.py      # writes web/data/standings.json
-  study.py        # the prediction study, run by hand
+  history.py      # past seasons, run by hand
   tests/
   requirements.txt
-data/raw/         # cached historical responses for study.py
+data/raw/         # cached historical responses for history.py
 web/              # Next.js app (Vercel root directory)
   data/standings.json
-  data/study.json
+  data/history.json
 .github/workflows/nightly.yml
 README.md
 ```
@@ -80,33 +78,14 @@ Teams are expected in a `standings` array. Fields used: `teamName`, `teamAbbrev`
 
 If validation fails, exit with an error and leave the old JSON alone. Never publish bad data.
 
-## Part 2: The study
-
-`study.py`, run by hand rather than nightly:
-
-- **Seasons:** 2021-22 to 2025-26. Cache raw responses.
-- **Snapshot:** standings on January 15 and at the end of the regular season.
-- **Predictors:** official points percentage and 3-2-1-0 points percentage at the snapshot.
-- **Target:** goal differential per game _after_ the snapshot (final minus snapshot, for both goals and games). This is neutral between the two systems.
-- **Method:** one simple linear regression per predictor. Hold out one season at a time and compare mean absolute error with a baseline that always predicts the training average.
-- **Output:** `study.json` with the error for each model and season, plus one Matplotlib chart for the README.
-
-Report whatever comes out. "No meaningful difference" is a valid result. Do not change the seasons, date, or target to get a better story.
-
-State these limits on the site and in the README:
-
-- Five seasons is only about 160 team-seasons.
-- Teams play to the current rules. Under 3-2-1-0 they might play differently late in tied games, so this re-scores history and does not simulate it.
-
-## Part 3: The site
+## Part 2: The site
 
 One page, good on mobile:
 
 1. One-sentence explanation and "Updated through games of {date}".
 2. Tonight's headline, generated from the data: the biggest riser and faller.
 3. Sortable table: 3-2-1-0 rank, team, GP, regulation wins, OT/SO wins, OT/SO losses, losses, official points, 3-2-1-0 points, both percentages, rank change. Conference filter.
-4. The study result: one plain-language sentence, one chart, and the limits.
-5. Link to the GitHub repo and a note that the site is unofficial and not affiliated with the NHL.
+4. Link to the GitHub repo and a note that the site is unofficial and not affiliated with the NHL.
 
 Show rank change with a sign or arrow as well as colour. Use team abbreviations as text; do not ship NHL or team logos.
 
@@ -136,8 +115,7 @@ Ask me before creating the repo, the Vercel project, or anything that costs mone
 - [ ] The site is live on Vercel
 - [ ] A manual workflow run updates the data and triggers a deploy
 - [ ] A scheduled run has worked overnight
-- [ ] The study runs from a clean clone with one command
-- [ ] The README has the question, method, result, limits, chart, and live link
+- [ ] The README has the method, limits, and live link
 
 ## Build order
 
@@ -147,6 +125,3 @@ Work in this order and stop after each step so I can review:
 2. `fetch.py` and `nightly.py`
 3. The site
 4. Deploy and the nightly workflow
-5. `study.py`, then add the result to the site and README
-
-After step 5, explain the regression, the hold-out method, and the result to me in plain language, then quiz me with five questions an analytics director might ask.

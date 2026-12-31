@@ -14,7 +14,7 @@ next-env.d.ts
 # Secrets and local settings
 .env*
 
-# Cached API responses; study.py downloads them again when missing
+# Cached API responses; history.py downloads them again when missing
 data/raw/
 
 # Temporary files and OS clutter
